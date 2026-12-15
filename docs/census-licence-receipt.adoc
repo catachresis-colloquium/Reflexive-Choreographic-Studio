@@ -1,0 +1,54 @@
+// SPDX-License-Identifier: CC-BY-SA-4.0
+= Census, provenance and licence/visibility receipt
+:toc:
+
+Date:: 2026-12-15
+Issue:: #4 (parent #3)
+
+== Decision
+
+Jonathan approved this repository as public on 2026-12-15, removing the
+former README instruction to keep it private with no licence encoded.
+Repository search at decision time verified `private: false`, default
+branch `main`.
+
+Licensing: code under MPL-2.0; documentation and prose under
+CC-BY-SA-4.0. See `LICENSE`, `LICENSES/MPL-2.0.txt`,
+`LICENSES/CC-BY-SA-4.0.txt` and `REUSE.toml`.
+
+== Census
+
+[cols="1,3"]
+|===
+| Path | Role
+
+| `archive/prototypes/reflexive-studio-a.html`
+| First recovered audio/AI/mannequin prototype; immutable recovery evidence.
+
+| `archive/prototypes/reflexive2studio-b.html`
+| Expanded v2 prototype; immutable recovery evidence.
+
+| `archive/recovered-base/reflexive-ai-studio.html`
+| Polished dependency-free Labanotation/movement-workbench scaffold;
+  immutable recovery evidence.
+
+| `studio/reflexive-ai-studio.html`
+| Active forward-development edition, with deterministic Standard MIDI
+  File export.
+
+| `tests/midi-export.test.ts`
+| MIDI export tests.
+
+| `rescue/PROVENANCE.adoc`
+| Hashes and lineage of recovered artifacts.
+
+| `rescue/MISSING.adoc`
+| Remaining recovery targets.
+|===
+
+== Evidence boundary
+
+This receipt does not claim an integrated studio exists. The preserved
+prototypes and the active edition remain separate historical inputs, as
+stated in `README.adoc`. Authorship beyond the contributor copyright
+notice in `REUSE.toml` is not asserted here.
