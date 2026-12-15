@@ -1,0 +1,15 @@
+version = 1
+SPDX-PackageName = "reflexive-ai-studio"
+SPDX-PackageSupplier = "Catachresis Colloquium"
+
+[[annotations]]
+path = ["studio/**", "archive/**", "tests/**"]
+SPDX-FileCopyrightText = "Catachresis Colloquium contributors"
+SPDX-License-Identifier = "MPL-2.0"
+precedence = "aggregate"
+
+[[annotations]]
+path = ["README.adoc", "rescue/**", "docs/**"]
+SPDX-FileCopyrightText = "Catachresis Colloquium contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+precedence = "aggregate"
